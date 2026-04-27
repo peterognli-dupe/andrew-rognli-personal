@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andrew Rognli - Automation Consultant</title>
+    <style>
+        :root { --primary: #2563eb; --secondary: #7c3aed; --dark: #1e293b; --light: #f8fafc; }
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: var(--dark); max-width: 800px; margin: 0 auto; padding: 20px; background-color: var(--light); }
+        header { text-align: center; padding: 30px 0; border-bottom: 1px solid #e2e8f0; }
+        h1 { color: var(--primary); margin: 10px 0; }
+        .tagline { color: #64748b; font-size: 1.1em; }
+        .container { padding: 30px 0; }
+        .service, .case-study { background: white; padding: 25px; border-radius: 8px; margin: 20px 0; box-shadow: 0 2px 4px rgba(0,0,0,0.1); border-left: 4px solid var(--primary); }
+        .service h2, .case-study h2 { color: var(--secondary); border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; }
+        .pricing { display: flex; justify-content: space-around; flex-wrap: wrap; margin: 30px 0; }
+        .plan { flex: 1; min-width: 250px; margin: 10px; padding: 20px; border: 1px solid #e2e8f0; border-radius: 8px; text-align: center; }
+        .plan h3 { color: var(--primary); }
+        .cta { text-align: center; margin: 30px 0; }
+        .btn { background: var(--primary); color: white; padding: 12px 30px; border: none; border-radius: 6px; font-size: 1.1em; cursor: pointer; text-decoration: none; display: inline-block; }
+        .btn:hover { background: #1d4ed8; }
+        footer { text-align: center; margin-top: 40px; color: #64748b; font-size: 0.9em; }
+        .contact-info { display: flex; justify-content: center; gap: 30px; margin: 20px 0; flex-wrap: wrap; }
+        .contact-item { display: flex; align-items: center; gap: 8px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Andrew Rognli</h1>
+        <p class="tagline">Automation Consultant – Turn Manual Processes into Hands-Off Workflows</p>
+    </header>
+
+    <div class="container">
+        <div class="contact-info">
+            <div class="contact-item">
+                <svg height="20" width="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4ZM20 6L12 11L4 6H20ZM20 18H4V8L12 13L20 8V18Z" fill="currentColor"></path></svg>
+                <a href="mailto:andrewrognli@gmail.com">andrewrognli@gmail.com</a>
+            </div>
+            <div class="contact-item">
+                <svg height="20" width="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 6.2 12 6.2ZM12 20C7.58 20 4 16.42 4 12C4 7.58 7.58 4 12 4C16.42 4 20 7.58 20 12C20 16.42 16.42 20 12 20ZM13 7H11V13H13V7ZM13 15H11V17H13V15Z" fill="currentColor"></path></svg>
+                <span>St. George, UT (Remote USA)</span>
+            </div>
+        </div>
+
+        <div class="service">
+            <h2>What I Do</h2>
+            <p>I help non-technical founders and small teams automate the repetitive tasks that eat up their time – without needing to learn code or hire a full-time developer.</p>
+            <p>Fixed-price packages starting at $1,500. Includes 30-day support and a guarantee that it works.</p>
+        </div>
+
+        <div class="case-study">
+            <h2>Case Studies</h2>
+            <h3>E-Commerce Automation – $2,500</h3>
+            <p><strong>Client:</strong> Shopify store (5-person team)</p>
+            <p><strong>Pain points:</strong> Manual order entry, missed shipping notifications, ad-hoc follow-up</p>
+            <p><strong>Automation delivered:</strong></p>
+            <ul>
+                <li>Shopify new order → Zapier → Google Sheets + ShipStation</li>
+                <li>Auto-generate shipping labels, update tracking in Shopify</li>
+                <li>Post-purchase nurture emails + review requests</li>
+                <li>Low-stock Slack alerts</li>
+            </ul>
+            <p><strong>Result:</strong> Saved 12 hours/week. ROI in <6 weeks. Client added $200/month retainer.</p>
+        </div>
+
+        <div class="case-study">
+            <h3>Agency Automation – $3,500</h3>
+            <p><strong>Client:</strong> Digital marketing agency (12 employees, 25+ clients)</p>
+            <p><strong>Pain points:</strong> Manual reporting, client onboarding delays, scattered campaign data</p>
+            <p><strong>Automation delivered:</strong></p>
+            <ul>
+                <li>Calendly → Airtable → Docusign → Slack alert (onboarding pipeline)</li>
+                <li>Google Analytics + Facebook Ads → Data Studio → PDF report (monthly auto-email)</li>
+                <li>Campaign alerting for budget overruns + conversion drops</li>
+            </ul>
+            <p><strong>Result:</strong> Saved 40 hours/month across team. ROI in <2 months. Agency now resells automation as a $500/month add-on.</p>
+        </div>
+
+        <div class="case-study">
+            <h3>Local Service Automation – $1,800</h3>
+            <p><strong>Client:</strong> HVAC repair company (8 technicians)</p>
+            <p><strong>Pain points:</strong> Missed calls, manual scheduling, slow invoice follow-up</p>
+            <p><strong>Automation delivered:</strong></p>
+            <ul>
+                <li>CallRail → Calendly SMS → Google Calendar → Technician dispatch</li>
+                <li>QuickBooks invoice generation + automated payment reminders</li>
+                <li>Post-job review-generation texts</li>
+            </ul>
+            <p><strong>Result:</strong> Saved 15 hours/week, faster payments, more reviews. ROI in <4 weeks.</p>
+        </div>
+
+        <div class="pricing">
+            <div class="plan">
+                <h3>Starter</h3>
+                <p class="price"><strong>$1,500</strong></p>
+                <p>Single workflow (e.g., lead → CRM) + setup</p>
+            </div>
+            <div class="plan">
+                <h3>Growth</h3>
+                <p class="price"><strong>$2,500</strong></p>
+                <p>Two workflows + dashboard + 60-day support</p>
+            </div>
+            <div class="plan">
+                <h3>Enterprise</h3>
+                <p class="price"><strong>$5,000</strong></p>
+                <p>End-to-end audit + 3 workflows + 90-day support</p>
+            </div>
+        </div>
+
+        <div class="cta">
+            <p>Book a free 30-minute automation audit to identify 2-3 manual tasks you can eliminate this week:</p>
+            <a href="mailto:andrewrognli@gmail.com?subject=Automation Audit Request" class="btn">Request Free Audit</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Andrew Rognli – Automation Consultant. Site hosted on GitHub Pages – no tracking, no cookies.</p>
+    </footer>
+</body>
+</html>
